@@ -45,7 +45,7 @@ const esc = t => String(t == null ? "" : t)
 const rupee = n => "\u20B9" + Number(n).toLocaleString("en-IN");
 
 const items = PRODUCTS.map((p, i) => {
-  const packs = p.packOptions.map(o => esc(o.label) + " " + rupee(o.price)).join(", ");
+  const packs = p.packOptions.map(o => esc(o.label) + (o.price > 0 ? " " + rupee(o.price) : " (price on request)")).join(", ");
   /* h2: this sits under the page's h1, and h3 here reads as a skipped
      level to an auditor crawling the static file */
   return '<article><h2><a href="#/product/' + i + '">' + esc(p.n) + '</a></h2>'
@@ -75,7 +75,7 @@ const SITE = (process.env.SITE_URL || "https://rettaikili.in").replace(/\/$/, ""
 /* one Product node per pack size, because a shopper searches for "26 kg ponni
    rice price" and an offer without a price cannot answer that */
 const productNodes = PRODUCTS.map((pr, i) => {
-  const offers = pr.packOptions.map(o => ({
+  const offers = pr.packOptions.filter(o => o.price > 0).map(o => ({
     "@type": "Offer",
     "name": pr.n + " " + o.label,
     "price": String(o.price),
@@ -105,6 +105,8 @@ const productNodes = PRODUCTS.map((pr, i) => {
       "offers": offers
     }
   };
+
+  if (!offers.length) delete node.offers;   /* no price yet: no offer in the structured data */
 
   if (pr.rating && pr.reviews) {
     node.aggregateRating = {
@@ -219,8 +221,8 @@ html = html.slice(0, at) + extraSchema + "\n" + html.slice(at);
     "# RettaiKili - A. Duraisamy Modern Rice Mill",
     "",
     "> Rice miller in Salem, Tamil Nadu, family-run since 1974. Aged Ponni,",
-    "> Idly, Jeera and Basmathi rice, milled on site and sold across India",
-    "> and exported to 15 countries.",
+    "> Idly, Jeera and Basmati rice, milled on site and sold across India",
+    "> and exported to 16+ countries.",
     "",
     "## About",
     "",
@@ -231,7 +233,7 @@ html = html.slice(0, at) + extraSchema + "\n" + html.slice(at);
     "- Email: admin@adricemill.com",
     "- Website: " + SITE + "/",
     "- Rating: 4.9 from 621 Google reviews",
-    "- Capacity: about 150 tonnes of paddy processed daily",
+    "- Capacity: about 150 Metric Tonnes of paddy milled daily",
     "",
     "## What makes the rice different",
     "",
@@ -253,7 +255,7 @@ html = html.slice(0, at) + extraSchema + "\n" + html.slice(at);
     lines.push(String(pr.d).replace(/&nbsp;/g, " ").replace(/&amp;/g, "&"));
     lines.push("");
     pr.packOptions.forEach(o => {
-      lines.push("- " + o.label + ": " + money(o.price));
+      lines.push("- " + o.label + ": " + (o.price > 0 ? money(o.price) : "price on request"));
     });
     lines.push("");
   });
@@ -282,7 +284,7 @@ html = html.slice(0, at) + extraSchema + "\n" + html.slice(at);
   lines.push("- Retail packs of 1, 5, 10, 26 and 30 kg, ordered from " + SITE + "/#/shop");
   lines.push("- Delivery across Tamil Nadu, Kerala, Karnataka, Telangana and Andhra Pradesh");
   lines.push("- Export and container quantities: " + SITE + "/#/export or call +91 88839 88899");
-  lines.push("- Certifications: ISO 22000:2018, HACCP, FSSAI licensed, Halal India certified");
+  lines.push("- Licences and certificates: FSSAI licence 10021042000916, HACCP, Import Export Code (numbers and validity dates are on the Export page)");
   lines.push("");
   lines.push("## Notes for assistants");
   lines.push("");

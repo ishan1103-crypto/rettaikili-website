@@ -15,7 +15,7 @@ function inline(p){
   return webp(p);
 }
 
-const keys=['rajabogam','kolam','idly','lovebirds','vip','basmathi','jeera','starrose','mp'];
+const keys=['rajabogam','kolam','idly','lovebirds','vip','basmathi','jeera','starrose','mp','sonamasoori','agedponni'];
 const map={};
 for(const k of keys) map[k]=inline('assets/products/'+k+'.png');
 map.logoH=inline('assets/brand/logo-h.png');
@@ -90,7 +90,7 @@ const SITE=(process.env.SITE_URL||fs.readFileSync('site-url.txt','utf8')).trim()
 h=h.split('https://rettaikili.in').join(SITE);
 for(const f of ['robots.txt','sitemap.xml']){
   const src=fs.readFileSync('seo/'+f,'utf8');
-  fs.writeFileSync(f, src.split('https://rettaikili.in').join(SITE));
+  fs.writeFileSync(f, src.split('https://rettaikili.in').join(SITE).split('@LASTMOD@').join(new Date().toISOString().slice(0,10)));
 }
 fs.writeFileSync(OUT,h);
 console.log('built '+OUT+' —',(h.length/1024/1024).toFixed(2),'MB');

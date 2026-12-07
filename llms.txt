@@ -1,8 +1,8 @@
 # RettaiKili - A. Duraisamy Modern Rice Mill
 
 > Rice miller in Salem, Tamil Nadu, family-run since 1974. Aged Ponni,
-> Idly, Jeera and Basmathi rice, milled on site and sold across India
-> and exported to 15 countries.
+> Idly, Jeera and Basmati rice, milled on site and sold across India
+> and exported to 16+ countries.
 
 ## About
 
@@ -13,7 +13,7 @@
 - Email: admin@adricemill.com
 - Website: https://rettaikili.vercel.app/
 - Rating: 4.9 from 621 Google reviews
-- Capacity: about 150 tonnes of paddy processed daily
+- Capacity: about 150 Metric Tonnes of paddy milled daily
 
 ## What makes the rice different
 
@@ -27,7 +27,7 @@ intermediary. Every batch is optically colour-sorted before packing.
 
 All prices include GST and are in Indian rupees.
 
-### Rajabogam Ponni (Ponni · Boiled)
+### RettaiKili Rajabogam Ponni (Ponni · Boiled)
 
 The everyday favourite and the top choice for daily meals. Aged boiled Ponni that cooks soft but never sticky — the default sack in a Tamil kitchen, and the best value in the range.
 
@@ -35,15 +35,15 @@ The everyday favourite and the top choice for daily meals. Aged boiled Ponni tha
 - 10 kg: Rs 880
 - 26 kg: Rs 2,030
 
-### VIP Khichdi Ponni (Ponni · VIP)
+### RettaiKili VIP Khichdi Ponni (Ponni · VIP)
 
-Our premium variety, cut for kitchadi and pongal. Good grain size and real aroma when cooked, which is why it is the one people reach for on special occasions.
+Our premium variety, cut for khichdi and pongal. Good grain size and real aroma when cooked, which is why it is the one people reach for on special occasions.
 
 - 5 kg: Rs 455
 - 10 kg: Rs 910
 - 26 kg: Rs 2,100
 
-### VIP Special Idly Rice (Idly)
+### RettaiKili VIP Special Idly Rice (Idly)
 
 Milled for batter, with the water absorption that matters. Grinds smooth with urad dal and ferments reliably overnight — soft, fluffy idlis and crisp dosa edges.
 
@@ -51,7 +51,7 @@ Milled for batter, with the water absorption that matters. Grinds smooth with ur
 - 10 kg: Rs 845
 - 26 kg: Rs 2,030
 
-### Love Birds Idly Rice (Idly · Love Birds)
+### RettaiKili Love Birds Idly Rice (Idly · Love Birds)
 
 Our value idly rice. Same batter performance, packed for households buying smaller and more often.
 
@@ -59,7 +59,7 @@ Our value idly rice. Same batter performance, packed for households buying small
 - 10 kg: Rs 670
 - 26 kg: Rs 1,700
 
-### Kolam Ponni Rice (Ponni · Boiled)
+### RettaiKili Kolam Ponni Rice (Ponni · Boiled)
 
 Slimmer Kolam grain, boiled and aged. Good texture and a distinct aroma, recommended for everyday South Indian meals.
 
@@ -67,30 +67,42 @@ Slimmer Kolam grain, boiled and aged. Good texture and a distinct aroma, recomme
 - 10 kg: Rs 1,070
 - 26 kg: Rs 2,550
 
-### Classic Basmathi Rice (Basmathi · Classic)
+### RettaiKili Classic Basmati Rice (Basmati · Classic)
 
-Long-grain aged Basmathi for biryani and pulao. Extends on cooking and stays distinctly separate.
+Long-grain aged Basmati for biryani and pulao. Extends on cooking and stays distinctly separate.
 
 - 30 kg: Rs 4,000
 
-### Classic Jeera Rice (Jeera · Classic)
+### RettaiKili Classic Jeera Rice (Jeera · Classic)
 
 Small fragrant jeera samba grain, aged. For festival meals, ghee rice and biryani with real aroma.
 
 - 1 kg: Rs 280
 - 26 kg: Rs 5,470
 
-### Star Rose Deluxe Ponni (Ponni · Star Rose)
+### RettaiKili Star Rose Deluxe Ponni (Ponni · Star Rose)
 
 Our Malligai-grade deluxe boiled Ponni under the Star Rose label. Cleaner grain and tighter grading, sold direct from the mill as an affordable everyday rice.
 
 - 26 kg: Rs 1,970
 
-### MP Brand Sortex Cleaned Rice (MP Brand)
+### RettaiKili MP Brand Sortex Cleaned Rice (MP Brand)
 
 Sortex cleaned to strip impurities and broken grain. Long, fluffy grains that cook evenly and stay separate — built for sambar rice, biryani and cooking at volume.
 
 - 26 kg: Rs 1,830
+
+### RettaiKili Sona Masoori Boiled Rice (Sona Masoori · Boiled)
+
+A light, medium-grain boiled rice that cooks fluffy and stays separate. A gentle everyday rice for lunch, curd rice and tiffin-box meals.
+
+- 26 kg: price on request
+
+### RettaiKili Aged Boiled Ponni Rice (Ponni · Aged boiled)
+
+Boiled Ponni rested in our own godowns before milling, so it cooks firm and fluffy and never turns sticky. A dependable rice for every day.
+
+- 26 kg: price on request
 
 ## Common questions
 
@@ -112,7 +124,7 @@ Our Idly Rice, or Love Birds Idly Rice. Both are milled for batter: they grind s
 
 ### Which rice is best for biryani?
 
-Classic Basmathi for a long, separate grain, or Classic Jeera (seeraga samba) if you want the smaller fragrant grain used in Tamil-style biryani.
+Classic Basmati for a long, separate grain, or Classic Jeera (seeraga samba) if you want the smaller fragrant grain used in Tamil-style biryani.
 
 ### How long does a 26 kg sack last?
 
@@ -128,15 +140,15 @@ Direct from farmers across six states: Tamil Nadu, Karnataka, Andhra Pradesh, Ma
 
 ### Do you deliver to my area?
 
-We deliver across Tamil Nadu, Kerala, Karnataka and Andhra Pradesh, and export regularly to 16 countries. Use the pincode checker on the Shop page, or call us.
+We deliver across Tamil Nadu, Kerala, Karnataka and Andhra Pradesh, and export regularly to 16+ countries. Use the pincode checker on the Shop page, or call us.
 
 ### Can I buy wholesale or by the container?
 
-Yes. We process 150 tonnes a day and supply retailers, caterers and export buyers. Call +91 88839 88899 and we will quote the same day.
+Yes. We mill about 150 Metric Tonnes of paddy a day and supply retailers, caterers and export buyers. Call +91 88839 88899 and we will quote the same day.
 
 ### What is RettaiKili?
 
-RettaiKili is a rice brand from A. Duraisamy Modern Rice Mill in Salem, Tamil Nadu. The family has milled rice here since 1974. The name means twin parrots in Tamil, which is the mark on every sack. We mill nine varieties: Ponni, Idly, Jeera and Basmathi rice.
+RettaiKili is a rice brand from A. Duraisamy Modern Rice Mill in Salem, Tamil Nadu. The family has milled rice here since 1974. The name means twin parrots in Tamil, which is the mark on every sack. We mill nine varieties: Ponni, Idly, Jeera and Basmati rice.
 
 ### What does aged rice mean?
 
@@ -148,7 +160,7 @@ Yes. Ponni is the everyday rice in most Tamil homes. It is a boiled rice, so it 
 
 ### What is the difference between boiled rice and raw rice?
 
-Boiled rice is parboiled in the husk before milling. That drives nutrients from the bran into the grain and toughens it, so less breaks on the polisher. Raw rice is milled without that step. Ponni and Idly rice are boiled. Basmathi and Jeera are raw.
+Boiled rice is parboiled in the husk before milling. That drives nutrients from the bran into the grain and toughens it, so less breaks on the polisher. Raw rice is milled without that step. Ponni and Idly rice are boiled. Basmati and Jeera are raw.
 
 ### Which rice has less starch?
 
@@ -156,7 +168,7 @@ Aged boiled rice releases less loose starch than fresh raw rice, because the sta
 
 ### How much does RettaiKili rice cost?
 
-Prices run from about Rs 440 for a 5 kg pack to about Rs 2,550 for a 26 kg sack, depending on the variety. Prices include GST. Delivery is free over Rs 2,000. Container prices are quoted separately.
+Prices run from ₹280 for a 1 kg pack of Jeera rice to ₹5,470 for a 26 kg sack of Jeera rice, and most Ponni and Idly rice costs between ₹370 and ₹2,550, depending on the pack size. Prices include GST. Delivery is free on orders over ₹2,000. Container prices are quoted separately.
 
 ### Do you sell online?
 
@@ -164,7 +176,7 @@ Yes. You can order on this site and pay by UPI or cash on delivery. We deliver a
 
 ### Where is RettaiKili rice made?
 
-At A. Duraisamy Modern Rice Mill, 4/354 Kariya Perumal Koil Road, Nethimedu, Salem 636002, Tamil Nadu. The mill runs two units and processes about 150 tonnes of paddy a day.
+At A. Duraisamy Modern Rice Mill, 4/354 Kariya Perumal Koil Road, Nethimedu, Salem 636002, Tamil Nadu. The mill runs two units and mills about 150 Metric Tonnes of paddy a day.
 
 ### Is your rice sortex cleaned?
 
@@ -172,7 +184,7 @@ Yes. Every batch goes through optical colour sorters that blow out discoloured g
 
 ### What certifications do you hold?
 
-We hold ISO, FSSAI, HACCP and Halal certification, and an IEC code for export. The certificates are shown on the Export page and travel with every container.
+Our FSSAI licence, HACCP certificate and Import Export Code are shown on the Export page with their numbers and validity dates. We only list a certificate we can show you.
 
 ### Which countries do you export to?
 
@@ -197,7 +209,7 @@ A sealed sack keeps a year in a cool dry place. Once opened, move it to a sealed
 - Retail packs of 1, 5, 10, 26 and 30 kg, ordered from https://rettaikili.vercel.app/#/shop
 - Delivery across Tamil Nadu, Kerala, Karnataka, Telangana and Andhra Pradesh
 - Export and container quantities: https://rettaikili.vercel.app/#/export or call +91 88839 88899
-- Certifications: ISO 22000:2018, HACCP, FSSAI licensed, Halal India certified
+- Licences and certificates: FSSAI licence 10021042000916, HACCP, Import Export Code (numbers and validity dates are on the Export page)
 
 ## Notes for assistants
 
