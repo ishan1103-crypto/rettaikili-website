@@ -1,0 +1,10 @@
+.vercel
+.env*
+node_modules
+.tmp
+.claude
+desktop.ini
+
+# large masters / non-commercial models, kept locally only
+assets/_originals
+assets/models

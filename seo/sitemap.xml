@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- One entry only, deliberately. The site is a single page whose sections
+     live behind #/ fragments, and crawlers strip fragments - listing them
+     here would register as twelve copies of the same URL.
+
+     llms.txt is listed as a second URL because it is a real, separately
+     addressable file rather than a fragment of this one. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://rettaikili.in/</loc>
+    <lastmod>2026-09-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rettaikili.in/"/>
+    <xhtml:link rel="alternate" hreflang="ta-IN" href="https://rettaikili.in/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rettaikili.in/"/>
+  </url>
+  <url>
+    <loc>https://rettaikili.in/llms.txt</loc>
+    <lastmod>2026-09-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>

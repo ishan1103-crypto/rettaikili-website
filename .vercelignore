@@ -1,0 +1,87 @@
+# only the built site and its videos are deployed
+node_modules
+.tmp
+.claude
+vercel-api
+src.html
+src.alt.html
+src.backup.html
+index.alt.html
+scripts
+build.js
+serve.js
+package.json
+package-lock.json
+index.backup.html
+assets/certs/*
+!assets/certs/*.sm.webp
+assets/clients/*
+!assets/clients/*.webp
+assets/gallery/*
+!assets/gallery/*.sm.webp
+!assets/gallery/*.sm.jpg
+assets/logo*
+*.pdf
+*.zip
+logos
+# Posters ARE deployed: 23 of them weigh half a megabyte together, and they
+# are what lets the reel gallery show every film even where the video file
+# itself was left out to keep the upload small.
+# posters
+/*.mp4
+
+# Reels the site does not load. They stay on the machine; excluding them
+# from the upload is what stops deploys failing part way through.
+# The story reel and the hero clips are NOT in this list.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+assets/_originals
+
+# The .webp files in these folders are what the site loads; the .png/.jpg
+# masters sit beside them and would otherwise be uploaded for nothing.
+assets/products/*.png
+assets/brand/*.png
+!assets/brand/icon-32.png
+!assets/brand/icon-192.png
+!assets/brand/apple-touch-icon.png
+!assets/brand/logo-schema.png
+
+# pre-change source snapshots
+src.pre-*.html
+.tmp
+
+# build inputs and backups
+seo
+site-url.txt
+*.pre-audit.js
+
+# never shipped: the parrot model is CC-BY-NC (non-commercial only), and these
+# clips are unused AI tests or footage the site does not show
+assets/models
+assets/videos/Extreme macro*
+assets/videos/PixVerse_*
+assets/videos/kling_*
+assets/videos/four-rices-reel.mp4
+assets/videos/mill-floor-clean.mp4
+assets/videos/naam hospital.mp4
+assets/videos/rice-macro-clean.mp4
+assets/videos/twin-parrots.mp4

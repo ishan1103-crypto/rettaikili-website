@@ -1,0 +1,6 @@
+{
+  "name": "rettaikili-payments",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Razorpay order creation and payment verification for rettaikili.in"
+}

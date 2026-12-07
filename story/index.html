@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RettaiKili · Fifty years of not selling rice before it is ready</title>
+<meta name="description" content="A. Duraisamy Modern Rice Mill has aged paddy in Salem since 1974. Six chapters on how the grain is grown, milled, rested and packed.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23F4EFE4'/><circle cx='16' cy='16' r='7' fill='%231C4227'/></svg>">
+<link rel="stylesheet" href="scrollcraft.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  /* Six colours, two faces. The paper ground is the brand's own pack cream;
+     the ink green and the gold are lifted off the RettaiKili sack. Fraunces is
+     here because this is genuinely a heritage feature about a fifty-year-old
+     family mill, which is the one case taste.md allows a serif. */
+  :root {
+    --sc-canvas:     #F4EFE4;
+    --sc-surface:    #E7DFCE;
+    --sc-ink:        #191512;
+    --sc-ink-soft:   #6A5F52;
+    --sc-accent:     #1C4227;
+    --sc-accent-ink: #F4EFE4;
+    --sc-font-display: "Fraunces", Georgia, serif;
+    --sc-font-text:    "Outfit", system-ui, sans-serif;
+
+    --paper:  #F4EFE4;
+    --ground: #191512;
+    --gold:   #A8802C;
+    --rule:   #D5C9B2;
+  }
+
+  body { background: var(--paper); }
+
+  /* ---- folio: the chaptered-editorial nav. No fixed bar, no CTA island. ---- */
+  .folio {
+    position: fixed; left: clamp(14px, 2.4vw, 34px); top: 50%;
+    transform: translateY(-50%); z-index: 40;
+    writing-mode: vertical-rl; text-orientation: mixed;
+    font-family: var(--sc-font-text); font-size: 11px; font-weight: 500;
+    letter-spacing: .22em; text-transform: uppercase;
+    color: var(--sc-ink-soft); mix-blend-mode: difference; filter: invert(1);
+    display: flex; align-items: center; gap: 14px;
+    transition: opacity .5s ease;
+  }
+  .folio__n { font-variant-numeric: tabular-nums; }
+  .folio__t { opacity: .62; }
+  .folio[data-hide="1"] { opacity: 0; }
+  @media (max-width: 760px) { .folio { display: none; } }
+
+  /* ---- the page is set in a measured column, print-style ---- */
+  .sheet { width: min(1180px, 92vw); margin: 0 auto; }
+  .col   { max-width: 62ch; }
+  .col--trail { margin-left: auto; }
+
+  /* ---- chapter intertitle: a full-stop title page between chapters ---- */
+  .plate {
+    min-height: 74vh; display: grid; align-content: center;
+    padding-block: clamp(4rem, 12vh, 11rem);
+    border-top: 1px solid var(--rule);
+  }
+  .plate__n {
+    font-family: var(--sc-font-text); font-size: 11px; font-weight: 500;
+    letter-spacing: .3em; text-transform: uppercase; color: var(--gold);
+    margin-bottom: clamp(1.4rem, 3vh, 2.6rem);
+  }
+  .plate__h {
+    font-family: var(--sc-font-display); font-weight: 900;
+    font-size: clamp(2.6rem, 7.4vw, 6rem); line-height: .96;
+    letter-spacing: -.028em; margin: 0; text-wrap: balance;
+    max-width: 16ch;
+  }
+  .plate__d {
+    font-family: var(--sc-font-text); font-weight: 300;
+    font-size: clamp(1rem, 1.5vw, 1.2rem); line-height: 1.6;
+    color: var(--sc-ink-soft); margin-top: clamp(1.4rem, 3vh, 2.4rem);
+    max-width: 46ch; text-wrap: pretty;
+  }
+
+  /* ---- prose ---- */
+  .prose p {
+    font-family: var(--sc-font-text); font-weight: 300;
+    font-size: clamp(1.02rem, 1.35vw, 1.18rem); line-height: 1.72;
+    max-width: 62ch; margin: 0 0 1.45em; text-wrap: pretty;
+  }
+  .prose strong { font-weight: 500; color: var(--sc-ink); }
+  .lede {
+    font-family: var(--sc-font-display); font-weight: 400;
+    font-size: clamp(1.35rem, 2.6vw, 2rem) !important;
+    line-height: 1.36 !important; letter-spacing: -.014em;
+    max-width: 30ch !important;
+  }
+
+  /* ---- media sits in its own column with a caption. It never bleeds
+         under type: that is a filmic move and this grammar forbids it. ---- */
+  .plate--dark { background: var(--ground); color: #EDE6D8; border-top: 0; }
+  .plate--dark .plate__h { color: #F6F1E6; }
+  .plate--dark .plate__d,
+  .plate--dark .prose p { color: #B9AE9E; }
+  .plate--dark .prose strong { color: #F6F1E6; }
+
+  .figure { margin: 0; }
+  .figure img, .figure .sc-stage__poster { display: block; width: 100%; height: auto; }
+  .figure figcaption {
+    font-family: var(--sc-font-text); font-size: 12.5px; font-weight: 300;
+    line-height: 1.55; color: var(--sc-ink-soft);
+    margin-top: .85rem; padding-left: .9rem;
+    border-left: 2px solid var(--gold); max-width: 42ch;
+  }
+  .plate--dark .figure figcaption { color: #9C9081; }
+
+  .spread {
+    display: grid; gap: clamp(2rem, 5vw, 4.5rem); align-items: start;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 900px) {
+    .spread--media-left  { grid-template-columns: 1.05fr .95fr; }
+    .spread--media-right { grid-template-columns: .95fr 1.05fr; }
+    .spread--media-right .figure { order: 2; }
+  }
+
+  /* ---- the running grain: signature move, part two ---- */
+  .grain-rail {
+    position: fixed; right: clamp(16px, 3vw, 46px); top: 0;
+    height: 100vh; width: 34px; z-index: 39;
+    pointer-events: none; display: grid; place-items: center;
+  }
+  .grain-rail__track {
+    position: absolute; inset: 8vh auto 8vh 50%; width: 1px;
+    background: linear-gradient(180deg, transparent, var(--rule) 12%, var(--rule) 88%, transparent);
+    transform: translateX(-50%);
+  }
+  .grain-seed {
+    position: absolute; left: 50%; top: 8vh;
+    width: 13px; height: 22px; margin-left: -6.5px;
+    border-radius: 50% 50% 46% 46% / 62% 62% 38% 38%;
+    background: #C9A227; box-shadow: 0 1px 4px rgba(0,0,0,.22);
+    transition: background .5s ease, transform .16s ease, box-shadow .5s ease;
+    will-change: transform;
+  }
+  .grain-seed[data-state="paddy"]   { background: #B8993F; border-radius: 50% 50% 30% 30% / 66% 66% 34% 34%; }
+  .grain-seed[data-state="aged"]    { background: #D9B85C; }
+  .grain-seed[data-state="milled"]  { background: #F2EADA; }
+  .grain-seed[data-state="cooked"]  { background: #FFFFFF; box-shadow: 0 0 14px rgba(255,255,255,.55), 0 1px 4px rgba(0,0,0,.2); }
+  .grain-label {
+    position: absolute; left: 50%; transform: translateX(-50%);
+    font-family: var(--sc-font-text); font-size: 9.5px; font-weight: 500;
+    letter-spacing: .18em; text-transform: uppercase; color: var(--sc-ink-soft);
+    white-space: nowrap; writing-mode: vertical-rl; opacity: .75;
+    transition: opacity .4s ease;
+  }
+  @media (max-width: 900px) { .grain-rail { display: none; } }
+
+  /* ---- the ageing meter: signature move, part one ---- */
+  .ageing { display: grid; gap: clamp(1.6rem, 4vh, 3rem); }
+  .ageing__read {
+    display: flex; align-items: baseline; gap: .7rem;
+    font-family: var(--sc-font-display); font-weight: 900;
+    font-size: clamp(3.4rem, 11vw, 8rem); line-height: .9;
+    letter-spacing: -.04em; color: #F6F1E6;
+    font-variant-numeric: tabular-nums;
+  }
+  .ageing__unit {
+    font-family: var(--sc-font-text); font-size: clamp(.85rem, 1.5vw, 1.05rem);
+    font-weight: 400; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--gold);
+  }
+  .ageing__bar {
+    height: 3px; background: rgba(246,241,230,.16); position: relative; overflow: hidden;
+  }
+  .ageing__fill {
+    position: absolute; inset: 0 auto 0 0; width: 0%;
+    background: var(--gold);
+  }
+  .ageing__scale {
+    display: flex; justify-content: space-between;
+    font-family: var(--sc-font-text); font-size: 11px; font-weight: 400;
+    letter-spacing: .16em; text-transform: uppercase; color: #8A7F70;
+  }
+  .ageing__note {
+    font-family: var(--sc-font-text); font-weight: 300; font-size: 1rem;
+    line-height: 1.65; color: #B9AE9E; max-width: 40ch; min-height: 5.2em;
+  }
+  .ageing__note b { color: #F6F1E6; font-weight: 500; }
+
+  /* ---- catalog spread ---- */
+  .cat { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: clamp(1.4rem, 3vw, 2.6rem); }
+  .cat__item { border-top: 1px solid var(--rule); padding-top: 1.1rem; }
+  .cat__n { font-family: var(--sc-font-text); font-size: 10.5px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+  .cat__h { font-family: var(--sc-font-display); font-weight: 600; font-size: 1.32rem; line-height: 1.2; margin: .5rem 0 .45rem; letter-spacing: -.015em; }
+  .cat__p { font-family: var(--sc-font-text); font-weight: 300; font-size: .93rem; line-height: 1.6; color: var(--sc-ink-soft); margin: 0; }
+
+  /* ---- colophon close: a masthead plate, CTA as running text ---- */
+  .colophon { border-top: 2px solid var(--ground); padding-top: clamp(2rem, 5vh, 3.4rem); }
+  .colophon__grid { display: grid; gap: clamp(1.6rem, 4vw, 3rem); grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+  .colophon dt { font-family: var(--sc-font-text); font-size: 10.5px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin-bottom: .5rem; }
+  .colophon dd { font-family: var(--sc-font-text); font-weight: 300; font-size: .97rem; line-height: 1.66; color: var(--sc-ink-soft); margin: 0; }
+  .colophon dd a { color: var(--sc-ink); text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .colophon dd a:hover { border-bottom-color: var(--gold); }
+  .running {
+    font-family: var(--sc-font-display); font-weight: 400;
+    font-size: clamp(1.3rem, 3.1vw, 2.3rem); line-height: 1.42;
+    letter-spacing: -.016em; max-width: 26ch; margin: clamp(2.4rem,6vh,4rem) 0 0;
+  }
+  .running a { color: var(--sc-ink); text-decoration: none; border-bottom: 2px solid var(--gold); }
+  .running a:hover { background: var(--gold); color: var(--paper); }
+
+  .masthead { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-bottom: 1.1rem; }
+  .masthead__m { font-family: var(--sc-font-display); font-weight: 900; font-size: clamp(1.5rem,3.4vw,2.4rem); letter-spacing: -.03em; }
+  .masthead__d { font-family: var(--sc-font-text); font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--sc-ink-soft); }
+
+  /* title page */
+  .title-page { min-height: 100svh; display: grid; align-content: center; padding-block: 12vh 8vh; }
+  .title-page__k { font-family: var(--sc-font-text); font-size: 11px; font-weight: 500; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+  .title-page__h {
+    font-family: var(--sc-font-display); font-weight: 900;
+    font-size: clamp(2.9rem, 8.6vw, 7.4rem); line-height: .93;
+    letter-spacing: -.032em; margin: clamp(1.6rem,4vh,2.8rem) 0 0;
+    max-width: 19ch; text-wrap: balance;
+  }
+  .title-page__h em { font-style: italic; font-weight: 400; }
+  .title-page__meta { display: flex; flex-wrap: wrap; gap: clamp(1.6rem,4vw,3.4rem); margin-top: clamp(2.4rem,6vh,4rem); }
+  .title-page__meta div { font-family: var(--sc-font-text); }
+  .title-page__meta dt { font-size: 10.5px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--sc-ink-soft); }
+  .title-page__meta dd { margin: .35rem 0 0; font-size: 1.02rem; font-weight: 400; }
+
+
+  /* content spreads inside a pinned act centre themselves in the held frame */
+  section[data-sc-act] > .sheet.spread,
+  section[data-sc-act] > .sheet:not(.colophon) {
+    min-height: 100svh; display: grid; align-content: center;
+  }
+  section[data-sc-act] > .sheet.spread { align-content: center; }
+  .plate > .sheet { min-height: 0; }
+  @media (max-width: 700px) {
+    .title-page__h { font-size: clamp(2.3rem, 11vw, 3.2rem); }
+    .plate__h { font-size: clamp(2rem, 9.4vw, 2.9rem); }
+  }
+</style>
+</head>
+<body>
+
+<span data-sc-progress></span>
+<div class="sc-grain" aria-hidden="true"></div>
+
+<!-- folio: chapter number and title, updating as chapters pass -->
+<nav class="folio" id="folio" aria-label="Chapter">
+  <span class="folio__n" id="folio-n">00</span>
+  <span class="folio__t" id="folio-t">Title page</span>
+</nav>
+
+<!-- the grain that follows the reader down the page -->
+<div class="grain-rail" aria-hidden="true">
+  <span class="grain-rail__track"></span>
+  <span class="grain-seed" id="grain-seed" data-state="paddy"></span>
+  <span class="grain-label" id="grain-label" style="top:8vh">Paddy</span>
+</div>
+
+<main id="top">
+
+  <!-- ============ TITLE PAGE. Type on paper, no media above the fold. ============ -->
+  <section class="plate title-page" data-sc-act="pin" data-sc-span="0.75" data-chapter="00" data-chapter-title="Title page" style="border-top:0">
+    <div class="sheet">
+      <p class="title-page__k" data-sc-in="up">A. Duraisamy Modern Rice Mill · Nethimedu, Salem</p>
+      <h1 class="title-page__h">
+        We do not sell rice <em>before it is ready.</em>
+      </h1>
+      <dl class="title-page__meta" data-sc-in="up" data-sc-reveal-at="0.3">
+        <div><dt>Milling since</dt><dd>1974</dd></div>
+        <div><dt>Processed daily</dt><dd>150 tonnes</dd></div>
+        <div><dt>Sourced from</dt><dd>Six states</dd></div>
+        <div><dt>Shipped to</dt><dd>15 countries</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ CH 1 · THE FIELD — flow + in, media column ============ -->
+  <section class="plate" data-sc-act="pin" data-sc-span="0.62" data-chapter="01" data-chapter-title="The field">
+    <div class="sheet">
+      <p class="plate__n" data-sc-in="up">Chapter one</p>
+      <h2 class="plate__h" data-sc-in="up" data-sc-reveal-at="0.12">Nobody grows the best of everything.</h2>
+      <p class="plate__d" data-sc-in="up" data-sc-reveal-at="0.2">
+        So we buy paddy from six states instead of one, and refuse the lots that do not hold up.
+      </p>
+    </div>
+  </section>
+
+  <section data-sc-act="pin" data-sc-span="0.95">
+    <div class="sheet spread spread--media-left" style="padding-block: clamp(3rem,9vh,7rem)">
+      <figure class="figure" data-sc-in="up" data-sc-parallax="0.06">
+        <img src="assets/field.webp" alt="Paddy growing in a field before harvest" loading="lazy" width="1400" height="933">
+        <figcaption>Paddy in the husk, before it comes anywhere near a mill. Ponni, Kolam, idly paddy and seeraga samba each have their own belt and their own harvest window.</figcaption>
+      </figure>
+      <div class="prose col" data-sc-in="up" data-sc-reveal-at="0.16">
+        <p class="lede">The rule has not changed since 1974: pay the farmer properly, and do not sell rice before it is ready.</p>
+        <p>We buy directly from farmers across <strong>Tamil Nadu, Karnataka, Andhra Pradesh, Madhya Pradesh, Telangana and Maharashtra</strong>. Not because six states sounds impressive, but because no single region grows the best of every variety in every season.</p>
+        <p>Buying wide is what lets us take the best lot of each. It is also what lets us <strong>refuse a lot</strong> that does not meet the mark, instead of milling it because it is all we have.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CH 2 · THE FLOOR — scrub (1 of 2), dark ground ============ -->
+  <section class="plate plate--dark" data-sc-act="pin" data-sc-span="0.62" data-chapter="02" data-chapter-title="The floor">
+    <div class="sheet">
+      <p class="plate__n" data-sc-in="up">Chapter two</p>
+      <h2 class="plate__h" data-sc-in="up" data-sc-reveal-at="0.12">A hundred and fifty tonnes, every day.</h2>
+      <p class="plate__d" data-sc-in="up" data-sc-reveal-at="0.2">
+        German and Italian lines, calibrated per variety rather than run at one setting.
+      </p>
+    </div>
+  </section>
+
+  <section class="plate--dark" data-sc-act="scrub" data-sc-span="1.7" data-sc-dwell="0.3">
+    <div class="sheet spread spread--media-right" style="padding-block: clamp(3rem,9vh,7rem)">
+      <figure class="figure" data-sc-stage>
+        <img class="sc-stage__poster" src="assets/floor-poster.webp" alt="" width="1280" height="720">
+        <video data-sc-scrub data-sc-src="assets/floor.mp4" data-sc-src-mobile="assets/floor-m.mp4" muted playsinline></video>
+        <figcaption>The milling floor at Nethimedu. Scroll advances the line frame by frame.</figcaption>
+      </figure>
+      <div class="prose col" data-sc-in="up">
+        <p>Husk and bran come off on modern hullers and polishers. Then the optical sorters do the work that decides how a sack actually looks: <strong>discoloured grain, stone and chaff pulled out by camera</strong>, thousands of times a second.</p>
+        <p>It is the least romantic part of the process and the one that matters most. A sack of rice is judged in the first two seconds it is opened.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CH 3 · THE WAIT — the signature move. Quietest act. ============ -->
+  <section class="plate plate--dark" data-sc-act="pin" data-sc-span="0.62" data-chapter="03" data-chapter-title="The wait">
+    <div class="sheet">
+      <p class="plate__n" data-sc-in="up">Chapter three</p>
+      <h2 class="plate__h" data-sc-in="up" data-sc-reveal-at="0.12">It is the paddy that ages. Not the rice.</h2>
+      <p class="plate__d" data-sc-in="up" data-sc-reveal-at="0.2">
+        Keep scrolling. You are aging it.
+      </p>
+    </div>
+  </section>
+
+  <section class="plate--dark" id="ageing-act" data-sc-act="scrub" data-sc-span="2.15" data-sc-dwell="0.42">
+    <div class="sheet spread spread--media-left" style="padding-block: clamp(3rem,9vh,7rem)">
+      <figure class="figure" data-sc-stage>
+        <img class="sc-stage__poster" src="assets/grain-poster.webp" alt="" width="1280" height="720">
+        <video data-sc-scrub data-sc-src="assets/grain.mp4" data-sc-src-mobile="assets/grain-m.mp4" muted playsinline></video>
+        <figcaption>Aged grain, at a scale the eye does not otherwise get.</figcaption>
+      </figure>
+      <div class="ageing">
+        <div class="ageing__read">
+          <span id="age-months">0</span><span class="ageing__unit" id="age-unit">months rested</span>
+        </div>
+        <div class="ageing__bar"><span class="ageing__fill" id="age-fill"></span></div>
+        <div class="ageing__scale"><span>Harvest</span><span>Three months</span><span>Ready</span></div>
+        <p class="ageing__note" id="age-note"><b>Fresh paddy.</b> Milled now, the grain is soft and high in moisture. It clumps in the pot and breaks under the huller.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CH 4 · 1974 — THE PEAK. Largest span on the page. ============ -->
+  <section class="plate" data-sc-act="pin" data-sc-span="0.8" data-chapter="04" data-chapter-title="1974">
+    <div class="sheet">
+      <p class="plate__n" data-sc-in="up">Chapter four</p>
+      <h2 class="plate__h" data-sc-kinetic="lines" data-sc-cue="0.05 0.55" data-sc-stagger="105">Ten bags of paddy, and a rule.</h2>
+      <p class="plate__d" data-sc-in="up" data-sc-reveal-at="0.34">
+        Fifty years later the mill is unrecognisable. The rule is not.
+      </p>
+    </div>
+  </section>
+
+  <section data-sc-act="pin" data-sc-span="2.5">
+    <div class="sheet spread spread--media-right" style="padding-block: clamp(3rem,9vh,7rem)">
+      <figure class="figure" data-sc-in="up" data-sc-parallax="0.07">
+        <img src="assets/founder.webp" alt="A member of the Duraisamy family at the mill, in front of stacked RettaiKili sacks" loading="lazy" width="1100" height="1400">
+        <figcaption>The family, at the mill, in front of the week's packing.</figcaption>
+      </figure>
+      <div class="prose col" data-sc-in="up" data-sc-reveal-at="0.14">
+        <p class="lede">A. Duraisamy Chettiyar started with ten bags of paddy in <span data-sc-count="1974" data-sc-count-at="0.3" data-sc-count-ms="900">1974</span>.</p>
+        <p>D. Udhayakumar and D. Sukumar joined in <strong>1978</strong>. D. Murugesan and D. Padmanabhan in <strong>1989</strong>. Three generations have now run the same floor, and the mill has been rebuilt around them more than once.</p>
+        <p>Today it processes <strong>150 tonnes a day</strong>, ships across India, and exports to <strong>15 countries</strong>. None of that is the point. The point is that in fifty years nobody has been allowed to move a sack out early because a customer was waiting.</p>
+        <p>That is the whole inheritance: <strong>pay the farmer properly, and do not sell rice before it is ready.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CH 5 · THE RANGE — catalog spread ============ -->
+  <section class="plate" data-sc-act="pin" data-sc-span="0.6" data-chapter="05" data-chapter-title="The range">
+    <div class="sheet">
+      <p class="plate__n" data-sc-in="up">Chapter five</p>
+      <h2 class="plate__h" data-sc-in="up" data-sc-reveal-at="0.12">Nine packs, four brands.</h2>
+    </div>
+  </section>
+
+  <section data-sc-act="pan" data-sc-span="1.05">
+    <div class="sheet" style="padding-block: clamp(2rem,7vh,5rem)">
+      <div class="cat" data-sc-in="up" data-sc-stagger="70">
+        <div class="cat__item"><p class="cat__n">Best seller</p><h3 class="cat__h">Rajabogam Ponni</h3><p class="cat__p">Aged boiled Ponni. Cooks soft but never sticky. The default sack in a Tamil kitchen.</p></div>
+        <div class="cat__item"><p class="cat__n">Ponni</p><h3 class="cat__h">VIP Khichdi Ponni</h3><p class="cat__p">Cut for kitchadi and pongal. Real aroma when cooked.</p></div>
+        <div class="cat__item"><p class="cat__n">Idly</p><h3 class="cat__h">VIP Special Idly Rice</h3><p class="cat__p">Milled for batter. Grinds smooth with urad dal and ferments overnight.</p></div>
+        <div class="cat__item"><p class="cat__n">Idly</p><h3 class="cat__h">Love Birds Idly Rice</h3><p class="cat__p">The value idly rice, packed for buying smaller and more often.</p></div>
+        <div class="cat__item"><p class="cat__n">Ponni</p><h3 class="cat__h">Kolam Ponni</h3><p class="cat__p">Slimmer Kolam grain, boiled and aged, with a distinct aroma.</p></div>
+        <div class="cat__item"><p class="cat__n">Basmathi</p><h3 class="cat__h">Classic Basmathi</h3><p class="cat__p">Long grain, aged for separate grains under a biryani.</p></div>
+        <div class="cat__item"><p class="cat__n">Jeera</p><h3 class="cat__h">Classic Jeera</h3><p class="cat__p">Seeraga samba, for biryani and pulao nights.</p></div>
+        <div class="cat__item"><p class="cat__n">Ponni</p><h3 class="cat__h">Star Rose Deluxe</h3><p class="cat__p">The deluxe Ponni, for when the meal matters.</p></div>
+        <div class="cat__item"><p class="cat__n">Sortex</p><h3 class="cat__h">MP Sortex Cleaned</h3><p class="cat__p">Graded and colour sorted, sack after sack the same.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CH 6 · COLOPHON — the close. Resolves and holds. ============ -->
+  <section class="plate" data-sc-act="pin" data-sc-span="1.05" data-chapter="06" data-chapter-title="Colophon">
+    <div class="sheet colophon">
+      <div class="masthead" data-sc-in="up">
+        <p class="masthead__m">RettaiKili</p>
+        <p class="masthead__d">A. Duraisamy Modern Rice Mill · Est. 1974</p>
+      </div>
+      <dl class="colophon__grid" data-sc-in="up" data-sc-reveal-at="0.16">
+        <div>
+          <dt>The mill</dt>
+          <dd>4/354, Kariya Perumal Koil Road,<br>Nethimedu, Salem 636002,<br>Tamil Nadu, India</dd>
+        </div>
+        <div>
+          <dt>Speak to us</dt>
+          <dd><a href="tel:+918883988899">+91 88839 88899</a><br><a href="mailto:admin@adricemill.com">admin@adricemill.com</a></dd>
+        </div>
+        <div>
+          <dt>Certified</dt>
+          <dd>ISO 22000:2018 · HACCP<br>FSSAI 10021042000916<br>Halal India</dd>
+        </div>
+        <div>
+          <dt>Rated</dt>
+          <dd>4.9 out of 5<br>from 625 Google reviews</dd>
+        </div>
+      </dl>
+      <p class="running" data-sc-in="up" data-sc-reveal-at="0.3">
+        The rice is milled, rested and packed in Salem. You can <a href="https://rettaikili.in/#/shop">order a sack</a>, or come and walk the floor yourself.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<script src="scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
+<script>
+/* ------------------------------------------------------------------
+   Bespoke page JS. The engine is untouched: everything here reads the
+   engine's own --sc-p progress variable and this page's data attributes.
+   ------------------------------------------------------------------ */
+(function () {
+  var prefersReduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ---- folio: chapter number and title, updating as chapters pass ---- */
+  var chapters = [].slice.call(document.querySelectorAll("[data-chapter]"));
+  var folioN = document.getElementById("folio-n");
+  var folioT = document.getElementById("folio-t");
+  var folio  = document.getElementById("folio");
+
+  /* ---- signature move 1: the reader ages the paddy by scrolling ----
+     Months are driven by how far through the ageing act the reader has
+     travelled, so the grain rests under their own hand rather than on a
+     timer. Six months is the real figure the mill works to. */
+  var ageAct   = document.getElementById("ageing-act");
+  var ageMonth = document.getElementById("age-months");
+  var ageFill  = document.getElementById("age-fill");
+  var ageNote  = document.getElementById("age-note");
+  var ageUnit  = document.getElementById("age-unit");
+
+  var NOTES = [
+    { at: 0,    m: 0, unit: "months rested", html: "<b>Fresh paddy.</b> Milled now, the grain is soft and high in moisture. It clumps in the pot and breaks under the huller." },
+    { at: 0.22, m: 1, unit: "month rested",  html: "<b>One month.</b> Moisture is still leaving the husk. The starch has not set. Most mills would have sold this already." },
+    { at: 0.45, m: 3, unit: "months rested", html: "<b>Three months.</b> The grain has hardened inside the husk. Breakage at the huller drops. It is close, and it is not ready." },
+    { at: 0.7,  m: 5, unit: "months rested", html: "<b>Five months.</b> Starch fully set. The grain will now hold its shape in boiling water instead of surrendering to it." },
+    { at: 0.88, m: 6, unit: "months rested", html: "<b>Six months. Ready.</b> Now it can be milled. Cooked, the grains stay separate, and the sack lasts longer in your kitchen." }
+  ];
+
+  var lastNote = -1;
+  function setAgeing(p) {
+    var idx = 0;
+    for (var i = 0; i < NOTES.length; i++) if (p >= NOTES[i].at) idx = i;
+    var n = NOTES[idx];
+    if (idx !== lastNote) {
+      ageNote.innerHTML = n.html;
+      ageUnit.textContent = n.unit;
+      lastNote = idx;
+    }
+    /* the number itself interpolates so it climbs rather than jumps */
+    var months = Math.min(6, Math.round(p * 6.6 * 10) / 10);
+    ageMonth.textContent = p >= 0.88 ? "6" : String(Math.floor(months));
+    ageFill.style.width = Math.max(0, Math.min(100, p * 108)) + "%";
+  }
+
+  /* ---- signature move 2: one grain travels the whole page ----
+     It changes state at the chapter that earns the change: paddy in the
+     field, aged after the wait, milled after the range, cooked at the close. */
+  var seed  = document.getElementById("grain-seed");
+  var label = document.getElementById("grain-label");
+  var STATES = [
+    { after: 0.00, state: "paddy",  text: "Paddy"  },
+    { after: 0.42, state: "aged",   text: "Aged"   },
+    { after: 0.68, state: "milled", text: "Milled" },
+    { after: 0.88, state: "cooked", text: "Cooked" }
+  ];
+  var lastState = "";
+
+  function frame() {
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - innerHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0;
+
+    /* grain travels the rail, top 8vh to bottom 8vh */
+    var travel = innerHeight * 0.84;
+    seed.style.transform = "translateY(" + (p * travel) + "px)";
+    label.style.top = (innerHeight * 0.08 + p * travel + 30) + "px";
+
+    var s = STATES[0];
+    for (var i = 0; i < STATES.length; i++) if (p >= STATES[i].after) s = STATES[i];
+    if (s.state !== lastState) {
+      seed.setAttribute("data-state", s.state);
+      label.textContent = s.text;
+      lastState = s.state;
+    }
+
+    /* ageing meter, driven by position within its own act */
+    if (ageAct) {
+      var r = ageAct.getBoundingClientRect();
+      var span = r.height - innerHeight;
+      var local = span > 0 ? (-r.top) / span : (r.top < 0 ? 1 : 0);
+      setAgeing(Math.min(1, Math.max(0, local)));
+    }
+
+    /* folio follows whichever chapter plate is currently above the middle */
+    var cur = null;
+    for (var j = 0; j < chapters.length; j++) {
+      if (chapters[j].getBoundingClientRect().top <= innerHeight * 0.55) cur = chapters[j];
+    }
+    if (cur) {
+      var n = cur.getAttribute("data-chapter");
+      if (folioN.textContent !== n) {
+        folioN.textContent = n;
+        folioT.textContent = cur.getAttribute("data-chapter-title");
+      }
+    }
+    folio.setAttribute("data-hide", p > 0.965 ? "1" : "0");
+
+    requestAnimationFrame(frame);
+  }
+
+  if (prefersReduced) {
+    /* no rAF loop: set the end state once so the page still reads correctly */
+    setAgeing(1);
+    seed.setAttribute("data-state", "cooked");
+    label.textContent = "Cooked";
+  } else {
+    requestAnimationFrame(frame);
+  }
+})();
+</script>
+</body>
+</html>

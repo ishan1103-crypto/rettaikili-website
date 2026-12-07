@@ -1,0 +1,65 @@
+User-agent: *
+Allow: /
+Disallow: /#/admin
+
+# The crawlers behind AI answers are listed explicitly. They are allowed for
+# the same reason search engines are: someone asking an assistant "where can I
+# buy aged ponni rice in Salem" should be told about this mill. Being absent
+# from these crawls does not protect anything — the site is public either way —
+# it only means the answer gets written without us.
+#
+# GPTBot and OAI-SearchBot are OpenAI's; ChatGPT-User is a live fetch made when
+# a person asks about a specific page. ClaudeBot and Claude-User are
+# Anthropic's, PerplexityBot is Perplexity's, Google-Extended controls whether
+# Google may use the pages for Gemini and AI Overviews, and Applebot-Extended
+# does the same for Apple.
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+Sitemap: https://rettaikili.vercel.app/sitemap.xml

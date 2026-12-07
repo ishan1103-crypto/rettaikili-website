@@ -1,0 +1,620 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(self), microphone=(), camera=(), payment=(self)"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/product/rettaikili-rajabogam-ponni",
+      "destination": "/#/product/0",
+      "permanent": true
+    },
+    {
+      "source": "/product/vip-kitchadi-ponni-rice",
+      "destination": "/#/product/1",
+      "permanent": true
+    },
+    {
+      "source": "/product/rettaikili-idly-rice",
+      "destination": "/#/product/2",
+      "permanent": true
+    },
+    {
+      "source": "/product/love-birds-idly-rice",
+      "destination": "/#/product/3",
+      "permanent": true
+    },
+    {
+      "source": "/product/rettaikili-kolam-ponni-rice",
+      "destination": "/#/product/4",
+      "permanent": true
+    },
+    {
+      "source": "/product/rettaikili-classic-basmathi-rice",
+      "destination": "/#/product/5",
+      "permanent": true
+    },
+    {
+      "source": "/product/rettaikili-classic-jeera-rice",
+      "destination": "/#/product/6",
+      "permanent": true
+    },
+    {
+      "source": "/product/star-rose-deluxe-ponni-rice",
+      "destination": "/#/product/7",
+      "permanent": true
+    },
+    {
+      "source": "/product/mp-brand-sortex-cleaned-rice",
+      "destination": "/#/product/8",
+      "permanent": true
+    },
+    {
+      "source": "/shop",
+      "destination": "/#/shop",
+      "permanent": true
+    },
+    {
+      "source": "/recipes",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/gallery",
+      "destination": "/#/about",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/#/about",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/#/contact",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/#/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/terms-of-service",
+      "destination": "/#/terms",
+      "permanent": true
+    },
+    {
+      "source": "/shipping-policy",
+      "destination": "/#/shipping",
+      "permanent": true
+    },
+    {
+      "source": "/refund-and-return-policy",
+      "destination": "/#/refunds",
+      "permanent": true
+    },
+    {
+      "source": "/wishlist",
+      "destination": "/#/saved",
+      "permanent": true
+    },
+    {
+      "source": "/cart",
+      "destination": "/#/shop",
+      "permanent": true
+    },
+    {
+      "source": "/checkout",
+      "destination": "/#/shop",
+      "permanent": true
+    },
+    {
+      "source": "/my-account",
+      "destination": "/#/track",
+      "permanent": true
+    },
+    {
+      "source": "/my-accounts",
+      "destination": "/#/track",
+      "permanent": true
+    },
+    {
+      "source": "/hyderabadi-chicken-briyani",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/indian-cuisine-tricolor-tiranga-pulao-recipe",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/leftover-rice-balls",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/mango-rice-recipe-south-indian-delight-with-a-tangy-twist",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/mint-rice-magic-spicy-minty-delight-recipe",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/moong-dal-pongal-a-sweet-savory-south-indian-delight",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/navratan-pulao",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/unlocking-rettai-kili-rice-poha-idlis-urd-dal-goodness",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/tomato-ketchup-manchurian-idli-recipe",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/vegetarian-recipes-flavorful-paneer-pulao",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/vegetarian-cabbage-rice-a-flavorful-and-nutritious-recipe",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/unniyappam-with-rice-flour",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/pulao-recipe-with-mushrooms",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/rajma-pulao",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/rice-bonda",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/raisin-infused-rice-cereal-sweet-breakfast-delight",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/rice-flour-sweet-poori",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/rice-cake-rettaikili-ponni-rice",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/rice-kheer-recipe-a-delicious-indian-rice-pudding",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/rice-pakoda-a-delectable-indian-snack-recipe",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/seke-undlaka",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/saffron-rice-recipe-harnessing-the-culinary-power-of-water",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/neer-dosa-recipe-taste-the-refreshing-south-india",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/south-indian-breakfast-rajabogam-ponni-rice-porridge",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/fried-rice-recipe-delicious-hibachi-inspired-creation",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/south-indian-cuisine-peanut-rice-delight",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/sweet-corn-kernels-palak-pulao-a-nutrient-rich-delight",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/onion-infused-mumbai-tawa-pulao-recipe",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/temple-puliyodarai",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/palak-briyani",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/ghee-rice-recipe-quick-flavorful",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/ginger-fried-rice-recipe-a-flavorful-and-quick-dish",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/kerala-matta-rice-puttu-a-scrumptious-kadala-curry-pairing",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/preparation-and-pineapple-rice-recipe-a-quick-and-flavorful-dish",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/ellu-sadam-bliss-authentic-sesame-rice-recipe-savor",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/easy-vegetable-pulao-delightful-simplicity",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/green-peas-pulao-a-delicious-and-nutrient-packed-rice-dish",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/peanut-rice",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/homemade-soya-chunks-biryani-a-flavorful-vegetarian-delight",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/indian-food-journey-nutrient-rich-chana-pulao",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/prawn-fried-rice-a-savory-seafood-delight",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/indian-snack-rice-masala-vadam-recipe",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/karnataka-donne-biryani",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/garlic-infused-turmeric-rice-recipe-a-flavorful-side-dish",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/drain-and-delight-parsi-brown-rice-recipe-for-culinary-excellence",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/dessert-recipe-instant-pot-date-rice-pudding",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/coconut-milk-rice-a-creamy-and-delicious-delight",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/cloves-infused-tomato-bath-karnataka-style-delight",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/chettinad-vegetable-biryani",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/cashew-pulao",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/carrot-crunch-delight-crispy-rice-cutlets-recipe",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/egg-biryani-recipe-a-flavorful-and-aromatic-delight",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/cabbage-rice-a-flavorful-and-wholesome-vegetable-delight",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/brinji-rice",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/assamese-cuisine-northeastern-flavors",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/revive-and-savor-leftover-food-recipes-to-transform-your-meals",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/rice-your-year-round-culinary-ally",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/premium-rice-excellence-rettaikilis-commitment-to-quality-2",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/recipes-grain-adventures-with-rice-reveries-culinary-journey",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/cultural-diversity-in-food-a-global-journey-at-rice-beyond",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/rice-cultivation-from-green-fields-to-global-plates",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/ponni-rice-a-nutritious-choice-for-health",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/rice-processing-a-global-staple-with-a-rich-history",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/rice-history-a-timeless-wonder-grain",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/a-guide-to-choosing-the-ideal-grain-for-culinary-perfection",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/sustainable-rice-cultivation-nurturing-our-future",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/the-ultimate-summer-comfort-food",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/traditions-of-rice-and-the-staple-status",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/toasting-rice-grains-a-flavorful-secret-for-perfect-rice-dishes",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/rice-hacks-unlocking-the-secrets-of-versatile-cooking",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/benefits-of-ponni-rice-a-nutritious-and-delicious-choice",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/soil-ecosystems-guardians-of-life-below-ground",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/empowering-women-in-rice-farming-unsung-heroes",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/history-of-idli-and-its-nutritious-health-benefits",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/chalkiness-in-rice-quality-factors-and-evaluation-methods",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/big-data-in-agriculture-unlocking-the-potential",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/customizable-meal-culinary-creativity-with-fried-rice",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/preserving-rice-freshness",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/rice-unveiled-nutritional-insights-and-rice-varieties",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/exploring-the-world-of-rice-based-cuisines",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/rice-recipes-unveiled-exploring-a-world-of-savory-delights",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/discovering-rice-varieties-a-global-culinary-odyssey",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/is-rice-fattening-lets-break-the-myth",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/from-farm-to-fork-rettaikilis-role-in-rice-production-2",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/the-science-of-milling-ensuring-premium-quality-rice-at-rettaikili",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/cultural-significance-of-rice-tradition-and-community-connection",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/paddy-fields-unveiled-exploring-wholesome-stories-journeys",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/elevate-with-rettaikili-rice-masterful-cooking-techniques",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/cooking-tips-for-perfect-rice-dishes-with-rettaikilis-recipe-corner",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/sushi-rolls-and-risotto-bowls-rice-diaries-journey",
+      "destination": "/#/recipes",
+      "permanent": true
+    },
+    {
+      "source": "/mapillai-samba-rice-a-nutrient-rich-tradition",
+      "destination": "/#/recipes",
+      "permanent": true
+    }
+  ]
+}
