@@ -232,7 +232,7 @@ html = html.slice(0, at) + extraSchema + "\n" + html.slice(at);
     "- Phone: +91 88839 88899",
     "- Email: admin@adricemill.com",
     "- Website: " + SITE + "/",
-    "- Rating: 4.9 from 621 Google reviews",
+    "- Rating: 4.9 from 737 Google reviews",
     "- Capacity: about 150 Metric Tonnes of paddy milled daily",
     "",
     "## What makes the rice different",
