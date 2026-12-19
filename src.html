@@ -1037,7 +1037,7 @@ h1,h2,h3,section,.page,[id]{scroll-margin-top:calc(var(--top-h) + 16px)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
 .brand svg{transition:transform .5s var(--ease)}
 .brand:hover svg{transform:rotate(-8deg) scale(1.06)}
-.logo{height:46px;width:auto;flex:none;min-width:0;object-fit:contain;
+.logo{height:54px;width:auto;flex:none;min-width:0;object-fit:contain;
   display:block;transition:transform .45s var(--ease)}
 /* the header is crowded; the logo must never be the thing that gives way */
 .brand{flex:none}
@@ -5738,8 +5738,8 @@ body:has(#p-shop.on) .top.stuck{backdrop-filter:none!important;-webkit-backdrop-
 .about-close{padding:clamp(56px,9vw,120px) 0;text-align:center;background:var(--card)}
 .about-close__t{margin:0;font-size:clamp(30px,5vw,60px);font-weight:800;letter-spacing:-.03em;line-height:1.1}
 @media(max-width:700px){.supply__grid{grid-template-columns:1fr}}
-.nums.live .nums__i{opacity:.38}
-.nums.live .nums__i.on{opacity:1;transform:translateY(-4px)}
+.nums.live .nums__i{opacity:1}
+.nums.live .nums__i.on{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.nums.live .nums__i{opacity:1;transform:none}}
 
 /* ============ the older home sections, in the new voice ================
@@ -6322,14 +6322,14 @@ body.orderok-on{overflow:hidden}
   <!-- ============ who we supply ============ -->
   <section class="supply" id="supply">
     <div class="wrap sec">
-      <div class="rail rv"><div class="rail-mark"></div><h2>Who we supply</h2>
+      <div class="rail rv"><div class="rail-mark"></div><h2>Order in bulk</h2>
         <p>A bulk rice supplier in Salem, from one trade sack to a full container.</p></div>
       <div>
         <ul class="supply__grid rv">
-          <li><h3>Wholesalers &amp; distributors</h3><p>Aged Ponni and boiled rice in 26 kg and 30 kg sacks, packed to your order.</p></li>
-          <li><h3>Supermarkets &amp; retail chains</h3><p>Branded 1 kg, 5 kg and 10 kg packs, ready for the shelf.</p></li>
-          <li><h3>HoReCa</h3><p>Hotels, restaurants, cafeterias, caterers and messes. Steady grain that cooks the same every batch.</p></li>
-          <li><h3>Rice exporters &amp; importers</h3><p>Container loads from a Salem rice mill, under our label or yours.</p></li>
+          <li><h3>Rice wholesalers</h3><p>Aged Ponni and boiled rice in 26 kg sacks, packed to your order.</p></li>
+          <li><h3>Chain of stores</h3><p>Branded 5 kg, 10 kg and 26 kg packs, or a custom packing size, ready for the shelf.</p></li>
+          <li><h3>Institutional orders &amp; canteens</h3><p>Hotels, restaurants, caterers, messes and canteens. Steady grain that cooks the same every batch.</p></li>
+          <li><h3>Ship a container</h3><p>Merchant exporters: container loads from a Salem rice mill, under our label or yours.</p></li>
         </ul>
         <p class="supply__cta rv"><a class="btn btn-solid" href="#/contact"><span>Ask for a bulk quote</span></a></p>
       </div>
@@ -6566,7 +6566,7 @@ body.orderok-on{overflow:hidden}
 <div class="page" id="p-shop">
   <div class="phead"><div class="wrap">
     <p class="eyebrow">SHOP</p><h2 class="page-h1" data-h1>Aged Ponni and boiled rice, <em>one standard.</em></h2>
-    <p>Aged Ponni rice, boiled rice, Idly, Jeera and Basmati from a Salem rice mill, in 1, 5, 10, 26 and 30&nbsp;kg packs. All prices include GST.</p>
+    <p>Aged Ponni rice, boiled rice, Idly, Jeera and Basmati from a Salem rice mill, in 5&nbsp;kg, 10&nbsp;kg and 26&nbsp;kg packs, plus custom packing sizes. All prices include GST.</p>
   </div></div>
   <section>
     <div class="wrap">
@@ -6701,40 +6701,6 @@ body.orderok-on{overflow:hidden}
           <address><span class="ph">[Unit 2 address &mdash; to be supplied]</span></address>
           <p><span class="ph">[Unit 2 phone &mdash; to be supplied]</span></p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FIND THE MILL ============ -->
-  <section id="where">
-    <div class="wrap sec">
-      <div class="rail rv"><div class="rail-mark"></div><h2>Where we are</h2>
-        <p>Unit 1, Nethimedu. Come and walk the floor.</p></div>
-      <div>
-        <!-- The map sits in the device frame that used to hold the gallery
-             collage. A map is already a screen, so the frame suits it, and
-             the lean-into-view lands on the thing people came here for. -->
-        <!-- Plain and full width. A map wants to be a map; the device frame
-             made it smaller and added a lean nobody asked for. -->
-        <div class="millmap rv">
-          <iframe
-            title="A. Duraisamy Modern Rice Mill on Google Maps"
-            data-src="https://www.google.com/maps?q=11.6448369,78.136043&amp;hl=en&amp;z=16&amp;output=embed"
-            width="100%" height="420" style="border:0"
-            referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-          <p class="millmap__cap">UNIT 1 &middot; A. Duraisamy Modern Rice Mill, Nethimedu, Salem.
-            <a href="https://www.google.com/maps/place/Rettai+Kili+UNIT+1+-+A.Duraisamy+Modern+Rice+Mill+(AD+New+Mill)/@11.6415024,78.1213386,3861m/data=!3m1!1e3!4m6!3m5!1s0x3babf021b6d128b1:0x319aa0aff1c5c920!8m2!3d11.6448369!4d78.136043!16s%2Fg%2F11bttfqbww?hl=en-IN" target="_blank" rel="noopener">Open in Maps</a></p>
-        </div>
-        <dl class="colophon__grid rv" data-d="1" style="margin-top:26px">
-          <div><dt>The mill</dt>
-            <dd>4/354, Kariya Perumal Koil Road,<br>Nethimedu, Salem 636002,<br>Tamil Nadu, India</dd></div>
-          <div><dt>Speak to us</dt>
-            <dd><a href="tel:+918883988899">+91 88839 88899</a><br><a href="mailto:admin@adricemill.com">admin@adricemill.com</a></dd></div>
-          <div><dt>Licensed</dt>
-            <dd>FSSAI 10021042000916<br>Import Export Code registered<br><a href="#/export">See certificates</a></dd></div>
-          <div><dt>Rated</dt>
-            <dd><span data-rev-score>4.9</span> out of 5<br>from <span data-rev-count>621</span> Google reviews</dd></div>
-        </dl>
       </div>
     </div>
   </section>
@@ -7366,7 +7332,7 @@ body.orderok-on{overflow:hidden}
         <!-- Goes to the mill's own page rather than straight out to Google
              Maps: the About section has the map, the opening hours and the
              certifications around it, which a bare map pin does not. -->
-        <p><a href="#/about" data-goto="where">4/354, Kariya Perumal Koil Road,<br>Nethimedu, Salem 636002,<br>Tamil Nadu, India</a></p>
+        <p><a href="#/contact">4/354, Kariya Perumal Koil Road,<br>Nethimedu, Salem 636002,<br>Tamil Nadu, India</a></p>
       </div>
       <div class="foot-reach__i">
         <span class="foot-reach__ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span>
@@ -11143,6 +11109,12 @@ function admShowPanel(on){
    translation of the interface and the buying flow, and variety names stay
    in the form the mill actually prints. */
 var TA = {
+  "Order in bulk":"மொத்தமாக ஆர்டர் செய்ய",
+  "Rice wholesalers":"அரிசி மொத்த வியாபாரிகள்",
+  "Chain of stores":"கடைத் தொடர்கள்",
+  "Institutional orders & canteens":"நிறுவன ஆர்டர்கள் & கேன்டீன்கள்",
+  "Ship a container":"கண்டெய்னர் அனுப்புங்கள்",
+  "Merchant exporters: container loads from a Salem rice mill, under our label or yours.":"வணிக ஏற்றுமதியாளர்களுக்கு: சேலம் அரிசி ஆலையிலிருந்து கண்டெய்னர் ஏற்றுமதி, எங்கள் அல்லது உங்கள் லேபிளில்.",
   "Blue pack":"நீல பை",
   "Black pack":"கருப்பு பை",
   "Light green pack":"வெளிர் பச்சை பை",
