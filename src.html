@@ -6285,7 +6285,7 @@ body.orderok-on{overflow:hidden}
   <header class="ah" id="hero-in">
     <p class="ah__kick">Milled in Salem since 1974</p>
     <h2 class="ah__h" data-h1>Rice worth <span>coming home.</span></h2>
-    <p class="ah__sub">Aged Ponni, Idly, Seeraga Samba and Basmati. Straight from the mill.</p>
+    <p class="ah__sub">Aged Ponni Rice, Idly Rice, Seeraga Samba Rice and Basmati Rice. Straight from the mill.</p>
     <p class="sr-only">RettaiKili is a family-run rice mill in Salem, Tamil Nadu. It has milled aged Ponni, Idly, Seeraga Samba and Basmati rice since 1974.</p>
     <div class="ah__cta">
       <a class="ah__buy" href="#/shop">Shop the range</a>
@@ -7522,12 +7522,6 @@ var PRODUCTS = [
   {img:"mp", stock:true, alts:[0,4,7], rating:4.9, reviews:621, review:{by:"Senthil Kumar", on:"Google review", text:"We are purchasing MP rice from Rettaikili for the past 2 years and the rice is nice and in good quality."}, n:"RettaiKili MP Brand Sortex Cleaned Rice", col:"Orange", sw:"#F29A1F", best:"Hotels, messes and caterers cooking in volume", k:"MP Brand", cat:"ponni", c1:"#4A5A63", c2:"#2C383E", tag:"Sale",
    packOptions:[{label:"26 kg",price:1830,was:1900}],
    d:"Sortex cleaned to strip impurities and broken grain. Long, fluffy grains that cook evenly and stay separate — built for sambar rice, biryani and cooking at volume.", u:"https://rettaikili.in/product/mp-brand-sortex-cleaned-rice/"},
-  {img:"sonamasoori", stock:true, alts:[0,4,7], enquire:true, n:"RettaiKili Sona Masoori Boiled Rice", col:"Maroon", sw:"#7A1F3D", best:"Lunch boxes, curd rice and light daily meals", k:"Sona Masoori · Boiled", cat:"boiled", c1:"#7A1F3D", c2:"#4E1226", tag:"New",
-   packOptions:[{label:"26 kg",price:0}],
-   d:"A light, medium-grain boiled rice that cooks fluffy and stays separate. A gentle everyday rice for lunch, curd rice and tiffin-box meals."},
-  {img:"agedponni", stock:true, alts:[0,4,7], enquire:true, n:"RettaiKili Aged Boiled Ponni Rice", col:"Teal", sw:"#1F6F6B", best:"Sambar, rasam and daily meals that need firm, separate grains", k:"Ponni · Aged boiled", cat:"ponni", c1:"#1F6F6B", c2:"#124643", tag:"New",
-   packOptions:[{label:"26 kg",price:0}],
-   d:"Boiled Ponni rested in our own godowns before milling, so it cooks firm and fluffy and never turns sticky. A dependable rice for every day."}
 ];
 applyPriceOverrides();
 
@@ -9703,7 +9697,7 @@ var REEL_PLAYABLE = {
 
 
 /* filters */
-var CATS=[["all","All rice"],["ponni","Ponni"],["boiled","Boiled"],["idly","Idly"],["jeera","Seeraga Samba"],["basmathi","Basmati"]];
+var CATS=[["all","All rice"],["ponni","Ponni"],["idly","Idly"],["jeera","Seeraga Samba"],["basmathi","Basmati"]];
 fill("filters",CATS.map(function(c,i){return '<button class="fbtn'+(i?"":" on")+'" data-f="'+c[0]+'">'+c[1]+'</button>';}).join(""));
 var filters=document.getElementById("filters");
 filters.addEventListener("click",function(e){

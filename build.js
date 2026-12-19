@@ -15,7 +15,7 @@ function inline(p){
   return webp(p);
 }
 
-const keys=['rajabogam','kolam','idly','lovebirds','vip','basmathi','jeera','starrose','mp','sonamasoori','agedponni'];
+const keys=['rajabogam','kolam','idly','lovebirds','vip','basmathi','jeera','starrose','mp'];
 const map={};
 for(const k of keys) map[k]=inline('assets/products/'+k+'.png');
 map.logoH=inline('assets/brand/logo-h.png');
