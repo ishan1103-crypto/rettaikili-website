@@ -1,7 +1,7 @@
 # RettaiKili - A. Duraisamy Modern Rice Mill
 
 > Rice miller in Salem, Tamil Nadu, family-run since 1974. Aged Ponni,
-> Idly, Jeera and Basmati rice, milled on site and sold across India
+> Idly, Seeraga Samba and Basmati rice, milled on site and sold across India
 > and exported to 16+ countries.
 
 ## About
@@ -27,7 +27,7 @@ intermediary. Every batch is optically colour-sorted before packing.
 
 All prices include GST and are in Indian rupees.
 
-### RettaiKili Rajabogam Ponni (Ponni · Boiled)
+### RettaiKili Rajabogam Ponni Rice (Ponni · Boiled)
 
 The everyday favourite and the top choice for daily meals. Aged boiled Ponni that cooks soft but never sticky — the default sack in a Tamil kitchen, and the best value in the range.
 
@@ -35,7 +35,7 @@ The everyday favourite and the top choice for daily meals. Aged boiled Ponni tha
 - 10 kg: Rs 880
 - 26 kg: Rs 2,030
 
-### RettaiKili VIP Khichdi Ponni (Ponni · VIP)
+### RettaiKili VIP Khichdi Ponni Rice (Ponni · VIP)
 
 Our premium variety, cut for khichdi and pongal. Good grain size and real aroma when cooked, which is why it is the one people reach for on special occasions.
 
@@ -43,7 +43,7 @@ Our premium variety, cut for khichdi and pongal. Good grain size and real aroma 
 - 10 kg: Rs 910
 - 26 kg: Rs 2,100
 
-### RettaiKili VIP Special Idly (Idly)
+### RettaiKili VIP Special Idly Rice (Idly)
 
 Milled for batter, with the water absorption that matters. Grinds smooth with urad dal and ferments reliably overnight — soft, fluffy idlis and crisp dosa edges.
 
@@ -51,7 +51,7 @@ Milled for batter, with the water absorption that matters. Grinds smooth with ur
 - 10 kg: Rs 845
 - 26 kg: Rs 2,030
 
-### RettaiKili Love Birds Idly (Idly · Love Birds)
+### RettaiKili Love Birds Idly Rice (Idly · Love Birds)
 
 Our value idly rice. Same batter performance, packed for households buying smaller and more often.
 
@@ -59,7 +59,7 @@ Our value idly rice. Same batter performance, packed for households buying small
 - 10 kg: Rs 670
 - 26 kg: Rs 1,700
 
-### RettaiKili Kolam Ponni (Ponni · Boiled)
+### RettaiKili Kolam Ponni Rice (Ponni · Boiled)
 
 Slimmer Kolam grain, boiled and aged. Good texture and a distinct aroma, recommended for everyday South Indian meals.
 
@@ -67,38 +67,38 @@ Slimmer Kolam grain, boiled and aged. Good texture and a distinct aroma, recomme
 - 10 kg: Rs 1,070
 - 26 kg: Rs 2,550
 
-### RettaiKili Classic Basmati (Basmati · Classic)
+### RettaiKili Classic Basmati Rice (Basmati · Classic)
 
 Long-grain aged Basmati for biryani and pulao. Extends on cooking and stays distinctly separate.
 
 - 30 kg: Rs 4,000
 
-### RettaiKili Classic Jeera (Jeera · Classic)
+### RettaiKili Classic Seeraga Samba Rice (Seeraga Samba · Classic)
 
-Small fragrant jeera samba grain, aged. For festival meals, ghee rice and biryani with real aroma.
+Small fragrant Seeraga Samba grain, aged. For festival meals, ghee rice and biryani with real aroma.
 
 - 1 kg: Rs 280
 - 26 kg: Rs 5,470
 
-### RettaiKili Star Rose Deluxe Ponni (Ponni · Star Rose)
+### RettaiKili Star Rose Deluxe Ponni Rice (Ponni · Star Rose)
 
 Our Malligai-grade deluxe boiled Ponni under the Star Rose label. Cleaner grain and tighter grading, sold direct from the mill as an affordable everyday rice.
 
 - 26 kg: Rs 1,970
 
-### RettaiKili MP Brand Sortex Cleaned (MP Brand)
+### RettaiKili MP Brand Sortex Cleaned Rice (MP Brand)
 
 Sortex cleaned to strip impurities and broken grain. Long, fluffy grains that cook evenly and stay separate — built for sambar rice, biryani and cooking at volume.
 
 - 26 kg: Rs 1,830
 
-### RettaiKili Sona Masoori Boiled (Sona Masoori · Boiled)
+### RettaiKili Sona Masoori Boiled Rice (Sona Masoori · Boiled)
 
 A light, medium-grain boiled rice that cooks fluffy and stays separate. A gentle everyday rice for lunch, curd rice and tiffin-box meals.
 
 - 26 kg: price on request
 
-### RettaiKili Aged Boiled Ponni (Ponni · Aged boiled)
+### RettaiKili Aged Boiled Ponni Rice (Ponni · Aged boiled)
 
 Boiled Ponni rested in our own godowns before milling, so it cooks firm and fluffy and never turns sticky. A dependable rice for every day.
 
@@ -124,7 +124,7 @@ Our Idly Rice, or Love Birds Idly Rice. Both are milled for batter: they grind s
 
 ### Which rice is best for biryani?
 
-Classic Basmati for a long, separate grain, or Classic Jeera (seeraga samba) if you want the smaller fragrant grain used in Tamil-style biryani.
+Classic Basmati for a long, separate grain, or Classic Seeraga Samba if you want the smaller fragrant grain used in Tamil-style biryani.
 
 ### How long does a 26 kg sack last?
 
@@ -148,7 +148,7 @@ Yes. We mill about 150 Metric Tonnes of paddy a day and supply retailers, catere
 
 ### What is RettaiKili?
 
-RettaiKili is a rice brand from A. Duraisamy Modern Rice Mill in Salem, Tamil Nadu. The family has milled rice here since 1974. The name means twin parrots in Tamil, which is the mark on every sack. We mill nine varieties: Ponni, Idly, Jeera and Basmati rice.
+RettaiKili is a rice brand from A. Duraisamy Modern Rice Mill in Salem, Tamil Nadu. The family has milled rice here since 1974. The name means twin parrots in Tamil, which is the mark on every sack. We mill nine varieties: Ponni, Idly, Seeraga Samba and Basmati rice.
 
 ### What does aged rice mean?
 
@@ -168,7 +168,7 @@ Aged boiled rice releases less loose starch than fresh raw rice, because the sta
 
 ### How much does RettaiKili rice cost?
 
-Prices run from ₹280 for a 1 kg pack of Jeera rice to ₹5,470 for a 26 kg sack of Jeera rice, and most Ponni and Idly rice costs between ₹370 and ₹2,550, depending on the pack size. Prices include GST. Delivery is free on orders over ₹2,000. Container prices are quoted separately.
+Prices run from ₹280 for a 1 kg pack of Seeraga Samba rice to ₹5,470 for a 26 kg sack of Seeraga Samba rice, and most Ponni and Idly rice costs between ₹370 and ₹2,550, depending on the pack size. Prices include GST. Delivery is free on orders over ₹2,000. Container prices are quoted separately.
 
 ### Do you sell online?
 

@@ -221,7 +221,7 @@ html = html.slice(0, at) + extraSchema + "\n" + html.slice(at);
     "# RettaiKili - A. Duraisamy Modern Rice Mill",
     "",
     "> Rice miller in Salem, Tamil Nadu, family-run since 1974. Aged Ponni,",
-    "> Idly, Jeera and Basmati rice, milled on site and sold across India",
+    "> Idly, Seeraga Samba and Basmati rice, milled on site and sold across India",
     "> and exported to 16+ countries.",
     "",
     "## About",
